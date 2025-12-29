@@ -1,0 +1,196 @@
+{
+  "name": "Demo Portfolio - Codexx",
+  "title": "Web Developer & Designer",
+  "description": "Experience the power of Codexx Portfolio Platform with this interactive demo",
+  "photo": "static/assets/profile-placeholder.svg",
+  "about": "Welcome to the Codexx Portfolio Platform! This is a live demo showcasing all the features available in our professional portfolio management system. Feel free to explore and customize this demo to see how your portfolio would look.",
+  "skills": [
+    {
+      "name": "Web Development",
+      "level": 90
+    },
+    {
+      "name": "UI/UX Design",
+      "level": 85
+    },
+    {
+      "name": "JavaScript",
+      "level": 88
+    },
+    {
+      "name": "React.js",
+      "level": 85
+    },
+    {
+      "name": "Python",
+      "level": 80
+    }
+  ],
+  "projects": [],
+  "contact": {
+    "email": "demo@codexx.com",
+    "phone": "+1 234 567 8900",
+    "location": "San Francisco, CA"
+  },
+  "social": {},
+  "messages": [],
+  "visitors": {
+    "total": 0,
+    "today": [],
+    "unique_ips": []
+  },
+  "settings": {
+    "theme": "luxury-gold"
+  },
+  "clients": [],
+  "portfolios": {
+    "Codexx": {
+      "name": "Codexx",
+      "title": "Web Developer & Designer",
+      "description": "Welcome to my professional portfolio.",
+      "skills": [],
+      "projects": [],
+      "settings": {
+        "theme": "luxury-gold"
+      },
+      "visitors": {
+        "total": 3,
+        "today": [
+          {
+            "ip": "105.235.130.116, 10.81.13.162",
+            "timestamp": "2025-12-29 19:27:05",
+            "date": "2025-12-29"
+          },
+          {
+            "ip": "105.235.130.116, 10.81.0.181",
+            "timestamp": "2025-12-29 19:28:26",
+            "date": "2025-12-29"
+          },
+          {
+            "ip": "105.235.130.116, 10.81.9.131",
+            "timestamp": "2025-12-29 19:28:55",
+            "date": "2025-12-29"
+          }
+        ],
+        "unique_ips": [
+          "105.235.130.116, 10.81.0.181",
+          "105.235.130.116, 10.81.9.131",
+          "105.235.130.116, 10.81.13.162"
+        ]
+      },
+      "messages": [
+        {
+          "id": 1,
+          "name": "Minou",
+          "email": "ahmed@example.com",
+          "message": "raerazezr",
+          "date": "2025-12-29 19:27:23",
+          "read": false,
+          "ip": "105.235.130.116, 10.81.8.13",
+          "recipient": "Codexx"
+        },
+        {
+          "id": 2,
+          "name": "Minou",
+          "email": "ahmed@example.com",
+          "message": "qsdfgqsfgsf",
+          "date": "2025-12-29 19:28:37",
+          "read": false,
+          "ip": "105.235.130.116, 10.81.0.181",
+          "recipient": "Codexx"
+        },
+        {
+          "id": 3,
+          "name": "CO",
+          "email": "Raesonrs@gmail.com",
+          "message": "dsqfqsfqsf",
+          "date": "2025-12-29 19:29:20",
+          "read": true,
+          "ip": "105.235.130.116, 10.81.0.181",
+          "recipient": "Codexx"
+        }
+      ],
+      "notifications": {
+        "telegram": {
+          "bot_token": "8223882654:AAGDVWEZUfLwbDI0lTlTs7sBwbBgORHarIc",
+          "chat_id": "5464520756",
+          "configured_at": "2025-12-29 19:28:14"
+        }
+      },
+      "clients": [
+        {
+          "id": 1,
+          "name": "CO",
+          "email": "Raesonrs@gmail.com",
+          "phone": "",
+          "company": "",
+          "project_title": "",
+          "project_description": "dsqfqsfqsf",
+          "status": "negotiation",
+          "price": "20",
+          "deadline": "",
+          "start_date": "2025-12-29",
+          "notes": "",
+          "payment_status": "partial",
+          "created_at": "2025-12-29 19:37:21",
+          "status_updated_at": "2025-12-29 19:37:57"
+        }
+      ]
+    },
+    "admin": {
+      "name": "admin",
+      "title": "Web Developer & Designer",
+      "description": "Welcome to my professional portfolio.",
+      "skills": [],
+      "projects": [],
+      "messages": [],
+      "clients": [],
+      "settings": {
+        "theme": "luxury-gold"
+      },
+      "visitors": {
+        "total": 1,
+        "today": [
+          {
+            "ip": "105.235.130.116, 10.81.12.228",
+            "timestamp": "2025-12-29 19:03:08",
+            "date": "2025-12-29"
+          }
+        ],
+        "unique_ips": [
+          "105.235.130.116, 10.81.12.228"
+        ]
+      }
+    },
+    "Raeson": {
+      "name": "Raeson",
+      "title": "Web Developer & Designer",
+      "description": "Welcome to my professional portfolio.",
+      "skills": [],
+      "projects": [],
+      "settings": {
+        "theme": "luxury-gold"
+      }
+    }
+  },
+  "users": [
+    {
+      "id": 1,
+      "username": "Codexx",
+      "password_hash": "scrypt:32768:8:1$0ajEslTbipXoBb6R$b84b36042532bb3445d7e462d5accb11a7118d19637096b1d4bda89c930f701a181c3b4d01d971d711509108ee641485972eedab8ea57bf9d52dabc8de215292",
+      "email": "raesondark@gmail.com",
+      "role": "user",
+      "is_demo": false,
+      "created_at": "2025-12-29 19:22:59"
+    },
+    {
+      "id": 2,
+      "username": "Raeson",
+      "password_hash": "scrypt:32768:8:1$lm3D0jJRkKPqbxme$d716cd69423d7bec8cb5814ba842fbf3ddf0dfa058b2cd272fd3b1677449435ecfdcc4a5641f2ab24abbb7d9f08a920d9b6ac017ed8a94ae1274d6197ad58820",
+      "email": "Raesonrs@gmail.com",
+      "role": "user",
+      "is_demo": false,
+      "created_at": "2025-12-29 19:25:11"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "name": "Demo Portfolio - Codexx",
+  "title": "Web Developer & Designer",
+  "description": "Experience the power of Codexx Portfolio Platform with this interactive demo",
+  "photo": "static/assets/profile-placeholder.svg",
+  "about": "Welcome to the Codexx Portfolio Platform! This is a live demo showcasing all the features available in our professional portfolio management system. Feel free to explore and customize this demo to see how your portfolio would look.",
+  "skills": [
+    {
+      "name": "Web Development",
+      "level": 90
+    },
+    {
+      "name": "UI/UX Design",
+      "level": 85
+    },
+    {
+      "name": "JavaScript",
+      "level": 88
+    },
+    {
+      "name": "React.js",
+      "level": 85
+    },
+    {
+      "name": "Python",
+      "level": 80
+    }
+  ],
+  "projects": [],
+  "contact": {
+    "email": "demo@codexx.com",
+    "phone": "+1 234 567 8900",
+    "location": "San Francisco, CA"
+  },
+  "social": {},
+  "messages": [
+    {
+      "id": 1,
+      "name": "Imed",
+      "email": "ahmed@example.com",
+      "message": "Logo Codexx",
+      "date": "2025-12-28 21:16:40",
+      "read": false,
+      "ip": "105.235.133.215, 10.81.1.156"
+    },
+    {
+      "id": 2,
+      "name": "codexx",
+      "email": "raesondark@gmail.com",
+      "message": "mdsfkljqsjf",
+      "date": "2025-12-28 21:45:29",
+      "read": false,
+      "ip": "105.235.133.215, 10.81.6.140"
+    }
+  ],
+  "visitors": {
+    "total": 12,
+    "today": [
+      {
+        "ip": "105.235.133.215, 10.81.3.78",
+        "timestamp": "2025-12-28 21:15:09",
+        "date": "2025-12-28"
+      },
+      {
+        "ip": "105.235.133.215, 10.81.6.140",
+        "timestamp": "2025-12-28 21:15:23",
+        "date": "2025-12-28"
+      },
+      {
+        "ip": "105.235.133.215, 10.81.1.156",
+        "timestamp": "2025-12-28 21:16:40",
+        "date": "2025-12-28"
+      },
+      {
+        "ip": "105.235.133.215, 10.81.12.167",
+        "timestamp": "2025-12-28 21:19:50",
+        "date": "2025-12-28"
+      },
+      {
+        "ip": "105.235.133.215, 10.81.13.126",
+        "timestamp": "2025-12-28 21:40:17",
+        "date": "2025-12-28"
+      },
+      {
+        "ip": "105.235.133.215, 10.81.12.167",
+        "timestamp": "2025-12-28 21:40:44",
+        "date": "2025-12-28"
+      },
+      {
+        "ip": "105.235.133.215, 10.81.0.181",
+        "timestamp": "2025-12-28 21:41:36",
+        "date": "2025-12-28"
+      },
+      {
+        "ip": "105.235.133.215, 10.81.5.166",
+        "timestamp": "2025-12-28 21:42:40",
+        "date": "2025-12-28"
+      },
+      {
+        "ip": "105.235.133.215, 10.81.6.140",
+        "timestamp": "2025-12-28 21:45:30",
+        "date": "2025-12-28"
+      },
+      {
+        "ip": "105.235.133.215, 10.81.4.236",
+        "timestamp": "2025-12-28 21:55:35",
+        "date": "2025-12-28"
+      },
+      {
+        "ip": "105.235.133.215, 10.81.8.13",
+        "timestamp": "2025-12-28 21:58:01",
+        "date": "2025-12-28"
+      },
+      {
+        "ip": "105.235.133.215, 10.81.13.126",
+        "timestamp": "2025-12-28 21:58:17",
+        "date": "2025-12-28"
+      }
+    ],
+    "unique_ips": [
+      "105.235.133.215, 10.81.8.13",
+      "105.235.133.215, 10.81.4.236",
+      "105.235.133.215, 10.81.0.181",
+      "105.235.133.215, 10.81.3.78",
+      "105.235.133.215, 10.81.6.140",
+      "105.235.133.215, 10.81.1.156",
+      "105.235.133.215, 10.81.12.167",
+      "105.235.133.215, 10.81.13.126",
+      "105.235.133.215, 10.81.5.166"
+    ]
+  },
+  "settings": {
+    "theme": "luxury-gold"
+  },
+  "clients": [],
+  "users": [
+    {
+      "id": 1,
+      "username": "Minou",
+      "password_hash": "scrypt:32768:8:1$Nlt3AFmlcI5PALd8$6e539cd7adf5fa2a12cd11e7d802c8a420549ca505e058b4ec67dda5ba85fcffa50a371a343ab6a4679dd2377452998ff245f8e111f6eec4456314348f77aa74",
+      "email": "raesondark@gmail.com",
+      "role": "user",
+      "is_demo": false,
+      "created_at": "2025-12-28 21:13:05"
+    }
+  ],
+  "portfolios": {
+    "Minou": {
+      "name": "Minou",
+      "title": "Logo Designer",
+      "description": "Welcome to my professional portfolio.",
+      "skills": [
+        {
+          "name": "Photoshop",
+          "level": 86
+        },
+        {
+          "name": "photograph",
+          "level": 75
+        }
+      ],
+      "projects": [],
+      "settings": {
+        "theme": "modern-dark"
+      },
+      "photo": "static/assets/uploads/profile_Minou_20251228_211501_photo_2025-12-01_18-53-08.jpg",
+      "clients": [
+        {
+          "id": 1,
+          "name": "Dark Raeson",
+          "email": "loyej41389@m3player.com",
+          "phone": "0549990984",
+          "company": "Fzlz",
+          "project_title": "uyya",
+          "project_description": "",
+          "status": "delivered",
+          "price": "35",
+          "deadline": "2025-12-30",
+          "start_date": "2026-01-05",
+          "notes": "",
+          "payment_status": "completed",
+          "created_at": "2025-12-28 21:30:54",
+          "status_updated_at": "2025-12-28 21:33:22"
+        }
+      ]
+    },
+    "admin": {
+      "name": "admin",
+      "title": "Web Developer & Designer",
+      "description": "Welcome to my professional portfolio.",
+      "skills": [],
+      "projects": [],
+      "messages": [],
+      "clients": [],
+      "settings": {
+        "theme": "terracotta-red"
+      },
+      "visitors": {
+        "total": 0,
+        "today": [],
+        "unique_ips": []
+      }
+    }
+  }
+}
